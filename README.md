@@ -107,3 +107,13 @@ npm test
 <p align="center">
   <img src="https://api.memegen.link/images/galaxy/Reading_static_diagrams/Simulating_electronics_and_aerospace_labs.png" width="380" alt="CircuitVerse-Studio. cute meme" />
 </p>
+
+---
+
+### 🌸 Project Vibe ✨
+
+> 🎀 *Design. Simulate. Explore—making electronics labs super fun!* ✨🔧
+
+<p align="center">
+  <img src="https://api.memegen.link/images/buzz/Interactive_circuits_and_sims/Made_aesthetic_in_CircuitVerse_Studio.png" width="380" alt="CircuitVerse-Studio cute meme" />
+</p>
