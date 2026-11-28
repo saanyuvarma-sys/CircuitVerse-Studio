@@ -105,5 +105,5 @@ npm test
 > 🚀 *Electronics, Aerospace & Simulation Labs—all in one place!* ✨
 
 <p align="center">
-  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/buzz/Digital_circuits_and_sims/Everywhere_in_CircuitVerse_Studio.png" width="320" alt="Project meme" />
 </p>
