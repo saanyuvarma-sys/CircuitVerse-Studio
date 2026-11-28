@@ -105,5 +105,5 @@ npm test
 > 🚀 *Electronics, Aerospace & Simulation Labs—all in one cute workspace!* ✨🌷
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="CircuitVerse-Studio. cute vibe" />
+  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="260" alt="CircuitVerse-Studio. cute vibe" />
 </p>
