@@ -100,9 +100,9 @@ npm test
 
 ---
 
-### 🌸 Project Vibe ✨
+### 🌿 Project Vibe ✨
 
-> 🚀 *Electronics, Aerospace & Simulation Labs—all in one cute workspace!* ✨🌷
+> 🚀 *Electronics, Aerospace & Simulation Labs—all in one cute workspace!* ✨💠
 
 <p align="center">
   <img src="https://media.giphy.com/media/sb7IwpP4Nt6d4D7VrG/giphy.gif" width="260" alt="CircuitVerse-Studio. cute vibe" />
