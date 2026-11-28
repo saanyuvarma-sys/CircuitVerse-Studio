@@ -100,10 +100,10 @@ npm test
 
 ---
 
-### 😄 Project Vibe
+### 🌸 Project Vibe ✨
 
-> 🚀 *Electronics, Aerospace & Simulation Labs—all in one place!* ✨
+> 🚀 *Electronics, Aerospace & Simulation Labs—all in one cute workspace!* ✨
 
 <p align="center">
-  <img src="https://api.memegen.link/images/buzz/Digital_circuits_and_sims/Everywhere_in_CircuitVerse_Studio.png" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/galaxy/Reading_static_diagrams/Simulating_electronics_and_aerospace_labs.png" width="380" alt="CircuitVerse-Studio. cute meme" />
 </p>
